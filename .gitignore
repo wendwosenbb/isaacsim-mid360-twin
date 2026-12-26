@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# your own recordings, captures and caches
+data/
+*.parsed.npz
+# third-party downloads (Livox STEP model) used by tools/step_to_usd.py
+downloads/
+# regenerated test asset for the probe's c3 experiment
+assets/Mid360_c3_overbudget.usdc
